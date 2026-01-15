@@ -37,9 +37,7 @@ using dashboards, reports, and data models.
 
 
 ### 📊 Projects
-- Sales Performance Dashboard (Power BI)
-- Insurance KPI & Revenue Analysis
-- SQL-Based Business Insights Projects
+- Walmart Sales Power BI Dashboard
 
 ### 🎯 Career Focus
 - Business Intelligence Analyst
