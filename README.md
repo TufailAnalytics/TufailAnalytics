@@ -1,16 +1,49 @@
-## Hi there 👋
+## Hi 👋 I'm Mohd Tufail
 
-<!--
-**TufailAnalytics/TufailAnalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 Business Intelligence Analyst | Aspiring BI Developer  
+🔹 6+ years of experience in Sales & Insurance Domain  
+🔹 Transitioning into Data & BI with strong business understanding  
 
-Here are some ideas to get you started:
+I specialize in transforming sales and business data into actionable insights
+using dashboards, reports, and data models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Domain Expertise
+- Sales Analytics
+- Insurance Business Metrics
+- Revenue, Target & Performance Analysis
+- Stakeholder-focused reporting
+
+### 🛠 Technical Skills
+**Power BI**
+- DAX
+- Data Modeling
+- Interactive Dashboards
+- Data Cleaning & Transformation (Power Query)
+
+**SQL**
+- Joins
+- Group By
+- Window Functions
+
+**Advanced Excel**
+- Pivot Tables & Pivot Charts
+- Index-Match
+- VLOOKUP
+
+**Productivity & AI Tools**
+- Microsoft 365 Copilot
+- ChatGPT (for analytics & automation)
+
+
+### 📊 Projects
+- Sales Performance Dashboard (Power BI)
+- Insurance KPI & Revenue Analysis
+- SQL-Based Business Insights Projects
+
+### 🎯 Career Focus
+- Business Intelligence Analyst
+- Data Analyst (Sales / Business Analytics)
+- Junior / Associate BI Developer
+
+### 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/mohd-tufail-sid
