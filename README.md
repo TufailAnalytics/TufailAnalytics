@@ -30,7 +30,8 @@ using dashboards, reports, and data models.
 - Index-Match
 - VLOOKUP
 
-**Productivity & AI Tools**
+### Tools
+- PostgreSQL
 - Microsoft 365 Copilot
 - ChatGPT (for analytics & automation)
 
@@ -42,6 +43,7 @@ using dashboards, reports, and data models.
 
 ### 🎯 Career Focus
 - Business Intelligence Analyst
+- Power BI Analyst
 - Data Analyst (Sales / Business Analytics)
 - Junior / Associate BI Developer
 
